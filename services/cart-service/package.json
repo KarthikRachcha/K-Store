@@ -1,0 +1,14 @@
+{
+  "name": "cart-service",
+  "version": "1.0.0",
+  "description": "Shopping cart microservice for ecommerce platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "jest"
+  },
+  "keywords": ["cart", "shopping", "microservice", "ecommerce"],
+  "author": "",
+  "license": "ISC"
+}
